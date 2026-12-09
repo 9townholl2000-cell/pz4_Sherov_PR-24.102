@@ -1,0 +1,4 @@
+Команды для просмотра истории
+git log --oneline
+git log --graph --all
+git diff
