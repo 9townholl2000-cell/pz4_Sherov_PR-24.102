@@ -1,0 +1,4 @@
+Команды для начала работы
+git config --global user.name "Имя"
+git config --global user.email "почта"
+git init
