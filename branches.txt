@@ -3,3 +3,4 @@ git branch
 git branch <имя>
 git switch <имя>
 git merge <имя>
+git branch -d <имя> - удалить ветку
