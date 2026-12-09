@@ -1,0 +1,5 @@
+Команды для сетевого репозитория
+git clone <адрес>
+git remote -v
+git push
+git pull
